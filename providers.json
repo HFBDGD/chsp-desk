@@ -1,0 +1,387 @@
+[
+  {
+    "id": "manna",
+    "name": "MannaCare",
+    "service": "Personal care",
+    "funding": "listed",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah"
+    ],
+    "coverage": "Regional candidate — exact service catchment not established",
+    "phone": "1300 902 023",
+    "email": "enquiries@mannacare.org.au",
+    "address": "371 Manningham Road, Doncaster VIC 3108",
+    "contact": "General enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "The provider's February 2025 fee schedule identifies personal care under CHSP. Confirm current funding and exact catchment.",
+    "sources": [
+      {
+        "label": "Provider contact",
+        "url": "https://www.mannacare.org.au/contact/"
+      },
+      {
+        "label": "Community services",
+        "url": "https://www.mannacare.org.au/community-services/"
+      },
+      {
+        "label": "My Aged Care — open original listing for manual verification",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/hw0926w-mannacare-inc/commonwealth-home-support-program/mannacare-in-home-support-kt4gbt09cc"
+      },
+      {
+        "label": "Provider CHSP fee schedule (February 2025; historical evidence)",
+        "url": "https://www.mannacare.org.au/wp-content/uploads/2025/08/CHSP-Fees-February-2025-1.pdf"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Provider-published 2025 CHSP fee schedule; current status needs confirmation"
+  },
+  {
+    "id": "uniting",
+    "name": "Uniting AgeWell — Melbourne East Metro",
+    "service": "Personal care",
+    "funding": "listed",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah"
+    ],
+    "coverage": "Provider lists all three LGAs for regional home care; confirm CHSP personal care at the specific address",
+    "phone": "03 8845 1800",
+    "email": "HCEast@unitingagewell.org",
+    "address": "378 Burwood Highway, Burwood East VIC 3151",
+    "contact": "East Metro home care team",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "Regional provider coverage and CHSP personal care are published separately.",
+    "sources": [
+      {
+        "label": "East Metro service area and contact",
+        "url": "https://www.unitingagewell.org/location/melbourne-east-metro-home-care/"
+      },
+      {
+        "label": "CHSP services",
+        "url": "https://www.unitingagewell.org/home-and-community/commonwealth-home-support-program/"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP service evidence"
+  },
+  {
+    "id": "adec",
+    "name": "ADEC",
+    "service": "Personal care",
+    "funding": "listed",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah"
+    ],
+    "coverage": "Metropolitan Melbourne advertised; exact CHSP personal care catchment requires confirmation",
+    "phone": "03 9480 7000",
+    "email": "info@adec.org.au",
+    "address": "Level 1, U22/855 Plenty Road, South Morang VIC 3752 (office)",
+    "contact": "General enquiries",
+    "language": "Multicultural support and bilingual staff; ask about the requested language",
+    "languages": [
+      "Hindi"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "Hindi appears in the provider’s aged-care brochure; actual worker availability is unknown.",
+    "sources": [
+      {
+        "label": "CHSP services and contacts",
+        "url": "https://adec.org.au/services/aged-care-services/commonwealth-home-support-program/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://adec.org.au/contact/"
+      },
+      {
+        "label": "Brochures",
+        "url": "https://adec.org.au/resources/brochure/"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP service evidence"
+  },
+  {
+    "id": "fronditha",
+    "name": "Fronditha Care",
+    "service": "Personal care",
+    "funding": "unconfirmed",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah"
+    ],
+    "coverage": "Regional research candidate; confirm service-specific catchment and funding",
+    "phone": "03 9552 4100",
+    "email": "info@fronditha.org",
+    "address": "Support Hub, Mulgrave VIC 3170 (general office)",
+    "contact": "General enquiries",
+    "language": "Greek-speaking and culturally focused support advertised; confirm worker availability",
+    "languages": [
+      "Greek"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "Check the linked official listing directly. Independent provider-site evidence for this specific CHSP service and region has not been established.",
+    "sources": [
+      {
+        "label": "Contact",
+        "url": "https://frondithacare.org.au/contact/"
+      },
+      {
+        "label": "Access and support",
+        "url": "https://frondithacare.org.au/access-support/"
+      },
+      {
+        "label": "My Aged Care — open original listing for manual verification",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/kjwq1pny-fronditha-care/commonwealth-home-support-program/fronditha-care-personal-care-eastern-metro-nw88w1hh0h"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Independent confirmation of CHSP personal care in the pilot area pending"
+  },
+  {
+    "id": "healthability",
+    "name": "healthAbility — In Home and Community Support",
+    "service": "Personal care",
+    "funding": "unconfirmed",
+    "areas": [
+      "Whitehorse",
+      "Manningham"
+    ],
+    "coverage": "Whitehorse and Manningham program identified; CHSP personal care funding not independently confirmed in this seed",
+    "phone": "03 9430 9100",
+    "email": "ihcs@healthability.org.au",
+    "address": "Box Hill VIC 3128 — confirm office for visits",
+    "contact": "In-home and community support team",
+    "language": "Language and culture matching advertised; specific languages unknown",
+    "languages": [],
+    "otherFunding": "Support at Home; private",
+    "notes": "Personal care advertised, but the funding relationship needs verification.",
+    "sources": [
+      {
+        "label": "In-home services and contact",
+        "url": "https://healthability.org.au/services/in-home-and-community-support"
+      },
+      {
+        "label": "Personal support",
+        "url": "https://healthability.org.au/services/personal-support"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Unconfirmed for requested service / catchment"
+  },
+  {
+    "id": "eastern",
+    "name": "Eastern Home Care",
+    "service": "Personal care",
+    "funding": "unconfirmed",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah"
+    ],
+    "coverage": "Box Hill North office; actual service catchment unknown",
+    "phone": "03 9890 4439 (option 2)",
+    "email": "info@easternhomecare.com.au",
+    "address": "80 Dorking Road, Box Hill North VIC 3129",
+    "contact": "General enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Not established",
+    "notes": "Website lists CHSP and home care packages together; direct CHSP personal care funding and coverage need confirmation.",
+    "sources": [
+      {
+        "label": "Provider website",
+        "url": "https://www.easternhomecare.com.au/"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Unconfirmed for requested service / catchment"
+  },
+  {
+    "id": "careconnect",
+    "name": "Care Connect",
+    "service": "Personal care",
+    "funding": "unconfirmed",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah"
+    ],
+    "coverage": "Eastern Metro coverage disputed on provider website; confirm before selection",
+    "phone": "1800 692 464",
+    "email": "",
+    "address": "Level 1, 204–206 Gipps Street, Abbotsford VIC 3067 (head office)",
+    "contact": "General enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "CHSP page FAQ describes Eastern and Western Metro personal care, but its service table appears inconsistent. Do not treat Eastern Metro CHSP funding as confirmed.",
+    "sources": [
+      {
+        "label": "CHSP service availability",
+        "url": "https://www.careconnect.org.au/commonwealth-home-support-program-chsp/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://www.careconnect.org.au/contact-us/"
+      },
+      {
+        "label": "Personal care",
+        "url": "https://www.careconnect.org.au/home-care-personal-care-services/"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Unconfirmed for requested service / catchment"
+  },
+  {
+    "id": "bass",
+    "name": "BASSCARE — Meals on Wheels",
+    "service": "Meals on Wheels",
+    "funding": "listed",
+    "areas": [
+      "Manningham"
+    ],
+    "coverage": "Manningham explicitly published for meal delivery",
+    "phone": "03 9880 4703",
+    "email": "mealsservice@basscare.org.au",
+    "address": "",
+    "contact": "Meals service team",
+    "language": "Dietary needs can be discussed; languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "Statewide directory gives an alternative Manningham number: 03 8809 0015. Provider site gives direct meal service number above.",
+    "sources": [
+      {
+        "label": "Meals service and catchment",
+        "url": "https://basscare.org.au/services/community-services/meals-on-wheels/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://basscare.org.au/contact/"
+      },
+      {
+        "label": "Meals on Wheels Victoria directory",
+        "url": "https://mealsonwheelsvictoria.org.au/get-support/find-your-local-service/"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "published LGA",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP service evidence"
+  },
+  {
+    "id": "whitehorse",
+    "name": "Whitehorse Meals on Wheels",
+    "service": "Meals on Wheels",
+    "funding": "listed",
+    "areas": [
+      "Whitehorse"
+    ],
+    "coverage": "Whitehorse City Council area explicitly published",
+    "phone": "03 9017 3881",
+    "email": "whitehorse@mow.net.au",
+    "address": "96–106 Springvale Road, Nunawading VIC 3131",
+    "contact": "Local meals service enquiries",
+    "language": "Dietary requirements: enquire; languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home; private",
+    "notes": "Operated by Newcastle Meals on Wheels. Use the local Melbourne number rather than the head-office number for general enquiries.",
+    "sources": [
+      {
+        "label": "Local contact",
+        "url": "https://nswmealsonwheels.org.au/services/whitehorse-meals-on-wheels/contact-us"
+      },
+      {
+        "label": "Meal services and catchment",
+        "url": "https://nswmealsonwheels.org.au/services/whitehorse-meals-on-wheels/our-meals"
+      },
+      {
+        "label": "Funding options",
+        "url": "https://nswmealsonwheels.org.au/services/whitehorse-meals-on-wheels/about-us2/about-us"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "published LGA",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP service evidence"
+  },
+  {
+    "id": "maroondah",
+    "name": "Maroondah City Council — Meals on Wheels",
+    "service": "Meals on Wheels",
+    "funding": "listed",
+    "areas": [
+      "Maroondah"
+    ],
+    "coverage": "Maroondah residents explicitly identified",
+    "phone": "03 9294 5632",
+    "email": "croydonmow@maroondah.vic.gov.au",
+    "address": "",
+    "contact": "Meals on Wheels team",
+    "language": "Council interpreter assistance available; meal dietary options advertised",
+    "languages": [],
+    "otherFunding": "Not established",
+    "notes": "Council site gives direct meal service number; call to establish funding, costs and intake.",
+    "sources": [
+      {
+        "label": "Meals service and contact",
+        "url": "https://www.maroondah.vic.gov.au/Community-support-business/Older-people/Support-for-seniors/Meals-on-Wheels"
+      },
+      {
+        "label": "Council CHSP information",
+        "url": "https://www.maroondah.vic.gov.au/Community-support-business/Positive-Ageing/Support-for-seniors"
+      },
+      {
+        "label": "Meals on Wheels Victoria directory",
+        "url": "https://mealsonwheelsvictoria.org.au/get-support/find-your-local-service/"
+      }
+    ],
+    "checked": "2026-12-11",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "published LGA",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP service evidence"
+  }
+]
