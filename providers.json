@@ -41,7 +41,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Provider-published 2025 CHSP fee schedule; current status needs confirmation"
+    "fundingEvidence": "Provider-published 2025 CHSP fee schedule; current status needs confirmation",
+    "publishedAreas": []
   },
   {
     "id": "uniting",
@@ -51,9 +52,12 @@
     "areas": [
       "Whitehorse",
       "Manningham",
-      "Maroondah"
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
     ],
-    "coverage": "Provider lists all three LGAs for regional home care; confirm CHSP personal care at the specific address",
+    "coverage": "East Metro home care covers all six councils. Knox Council documented the CHSP transfer for this service in 2021; local funding elsewhere and current intake require confirmation.",
     "phone": "03 8845 1800",
     "email": "HCEast@unitingagewell.org",
     "address": "378 Burwood Highway, Burwood East VIC 3151",
@@ -70,14 +74,21 @@
       {
         "label": "CHSP services",
         "url": "https://www.unitingagewell.org/home-and-community/commonwealth-home-support-program/"
+      },
+      {
+        "label": "Knox Council: 2021 CHSP transfer to Uniting AgeWell",
+        "url": "https://www.knox.vic.gov.au/whats-happening/news/new-provider-aged-care-services"
       }
     ],
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Published CHSP service evidence"
+    "fundingEvidence": "Published CHSP service evidence",
+    "publishedAreas": [
+      "Knox"
+    ]
   },
   {
     "id": "adec",
@@ -87,9 +98,12 @@
     "areas": [
       "Whitehorse",
       "Manningham",
-      "Maroondah"
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
     ],
-    "coverage": "Metropolitan Melbourne advertised; exact CHSP personal care catchment requires confirmation",
+    "coverage": "Metropolitan Melbourne service advertised; verify CHSP funding and specific address in each council.",
     "phone": "03 9480 7000",
     "email": "info@adec.org.au",
     "address": "Level 1, U22/855 Plenty Road, South Morang VIC 3752 (office)",
@@ -114,12 +128,13 @@
         "url": "https://adec.org.au/resources/brochure/"
       }
     ],
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Published CHSP service evidence"
+    "fundingEvidence": "Published CHSP service evidence",
+    "publishedAreas": []
   },
   {
     "id": "fronditha",
@@ -169,7 +184,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "id": "healthability",
@@ -204,7 +220,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Unconfirmed for requested service / catchment"
+    "fundingEvidence": "Unconfirmed for requested service / catchment",
+    "publishedAreas": []
   },
   {
     "id": "eastern",
@@ -236,7 +253,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Unconfirmed for requested service / catchment"
+    "fundingEvidence": "Unconfirmed for requested service / catchment",
+    "publishedAreas": []
   },
   {
     "id": "careconnect",
@@ -276,7 +294,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Unconfirmed for requested service / catchment"
+    "fundingEvidence": "Unconfirmed for requested service / catchment",
+    "publishedAreas": []
   },
   {
     "id": "bass",
@@ -284,9 +303,10 @@
     "service": "Meals on Wheels",
     "funding": "listed",
     "areas": [
-      "Manningham"
+      "Manningham",
+      "Boroondara"
     ],
-    "coverage": "Manningham explicitly published for meal delivery",
+    "coverage": "Boroondara and Manningham meal delivery areas published; confirm specific address and intake.",
     "phone": "03 9880 4703",
     "email": "mealsservice@basscare.org.au",
     "address": "",
@@ -294,7 +314,7 @@
     "language": "Dietary needs can be discussed; languages not established",
     "languages": [],
     "otherFunding": "Support at Home",
-    "notes": "Statewide directory gives an alternative Manningham number: 03 8809 0015. Provider site gives direct meal service number above.",
+    "notes": "Use the dedicated meals team telephone; both councils are explicitly covered by the provider.",
     "sources": [
       {
         "label": "Meals service and catchment",
@@ -309,12 +329,16 @@
         "url": "https://mealsonwheelsvictoria.org.au/get-support/find-your-local-service/"
       }
     ],
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "published LGA",
     "availabilityChecked": null,
-    "fundingEvidence": "Published CHSP service evidence"
+    "fundingEvidence": "Published CHSP service evidence",
+    "publishedAreas": [
+      "Manningham",
+      "Boroondara"
+    ]
   },
   {
     "id": "whitehorse",
@@ -352,7 +376,10 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "published LGA",
     "availabilityChecked": null,
-    "fundingEvidence": "Published CHSP service evidence"
+    "fundingEvidence": "Published CHSP service evidence",
+    "publishedAreas": [
+      "Whitehorse"
+    ]
   },
   {
     "id": "maroondah",
@@ -390,7 +417,10 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "published LGA",
     "availabilityChecked": null,
-    "fundingEvidence": "Published CHSP service evidence"
+    "fundingEvidence": "Published CHSP service evidence",
+    "publishedAreas": [
+      "Maroondah"
+    ]
   },
   {
     "id": "fronditha",
@@ -440,7 +470,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "id": "fronditha",
@@ -490,7 +521,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "id": "manna",
@@ -534,7 +566,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "id": "uniting",
@@ -544,9 +577,12 @@
     "areas": [
       "Whitehorse",
       "Manningham",
-      "Maroondah"
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
     ],
-    "coverage": "Provider lists all three LGAs for regional home care; confirm CHSP personal care at the specific address",
+    "coverage": "East Metro home care covers all six councils. Knox Council documented the CHSP transfer for this service in 2021; local funding elsewhere and current intake require confirmation.",
     "phone": "03 8845 1800",
     "email": "HCEast@unitingagewell.org",
     "address": "378 Burwood Highway, Burwood East VIC 3151",
@@ -563,14 +599,21 @@
       {
         "label": "CHSP services",
         "url": "https://www.unitingagewell.org/home-and-community/commonwealth-home-support-program/"
+      },
+      {
+        "label": "Knox Council: 2021 CHSP transfer to Uniting AgeWell",
+        "url": "https://www.knox.vic.gov.au/whats-happening/news/new-provider-aged-care-services"
       }
     ],
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": [
+      "Knox"
+    ]
   },
   {
     "id": "uniting",
@@ -580,9 +623,12 @@
     "areas": [
       "Whitehorse",
       "Manningham",
-      "Maroondah"
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
     ],
-    "coverage": "Provider lists all three LGAs for regional home care; confirm CHSP personal care at the specific address",
+    "coverage": "East Metro home care covers all six councils. Knox Council documented the CHSP transfer for this service in 2021; local funding elsewhere and current intake require confirmation.",
     "phone": "03 8845 1800",
     "email": "HCEast@unitingagewell.org",
     "address": "378 Burwood Highway, Burwood East VIC 3151",
@@ -603,14 +649,21 @@
       {
         "label": "Regional respite",
         "url": "https://www.unitingagewell.org/location/carer-respite-services-melbourne/"
+      },
+      {
+        "label": "Knox Council: 2021 CHSP transfer to Uniting AgeWell",
+        "url": "https://www.knox.vic.gov.au/whats-happening/news/new-provider-aged-care-services"
       }
     ],
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": [
+      "Knox"
+    ]
   },
   {
     "id": "adec",
@@ -620,9 +673,12 @@
     "areas": [
       "Whitehorse",
       "Manningham",
-      "Maroondah"
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
     ],
-    "coverage": "Metropolitan Melbourne advertised; exact CHSP personal care catchment requires confirmation",
+    "coverage": "Metropolitan Melbourne service advertised; verify CHSP funding and specific address in each council.",
     "phone": "03 9480 7000",
     "email": "info@adec.org.au",
     "address": "Level 1, U22/855 Plenty Road, South Morang VIC 3752 (office)",
@@ -647,12 +703,13 @@
         "url": "https://adec.org.au/resources/brochure/"
       }
     ],
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "id": "healthability",
@@ -691,7 +748,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Funding or service-specific regional evidence incomplete"
+    "fundingEvidence": "Funding or service-specific regional evidence incomplete",
+    "publishedAreas": []
   },
   {
     "id": "healthability",
@@ -730,7 +788,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Funding or service-specific regional evidence incomplete"
+    "fundingEvidence": "Funding or service-specific regional evidence incomplete",
+    "publishedAreas": []
   },
   {
     "id": "careconnect",
@@ -770,7 +829,8 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Funding or service-specific regional evidence incomplete"
+    "fundingEvidence": "Funding or service-specific regional evidence incomplete",
+    "publishedAreas": []
   },
   {
     "id": "careconnect",
@@ -810,15 +870,17 @@
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
     "availabilityChecked": null,
-    "fundingEvidence": "Funding or service-specific regional evidence incomplete"
+    "fundingEvidence": "Funding or service-specific regional evidence incomplete",
+    "publishedAreas": []
   },
   {
     "areas": [
       "Whitehorse",
       "Manningham",
-      "Maroondah"
+      "Maroondah",
+      "Yarra Ranges"
     ],
-    "coverage": "Regional candidate — confirm service and address with intake",
+    "coverage": "Historical Yarra Ranges CHSP transfer identified; Eastern Metro candidate for other listed councils. Confirm present service and address.",
     "phone": "1300 698 624",
     "email": "hello@vmch.com.au",
     "address": "",
@@ -826,7 +888,7 @@
     "language": "Specific languages not established",
     "languages": [],
     "otherFunding": "Support at Home",
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
@@ -845,20 +907,28 @@
       {
         "label": "Original My Aged Care listing — verify manually",
         "url": "https://www.myagedcare.gov.au/find-a-provider/search/32jyb537-villa-maria-catholic-homes-limited/help-at-home/vmch-eastern-metro-chsp-1x7yn7j1q0"
+      },
+      {
+        "label": "2022 Yarra Ranges transfer of aged care services — industry report",
+        "url": "https://www.theweeklysource.com.au/vmch-and-micare-to-take-over-aged-care-services-from-yarra-ranges-council/"
       }
     ],
     "service": "Personal care",
     "funding": "listed",
     "notes": "Provider advertises CHSP personal care; confirm local funding.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": [
+      "Yarra Ranges"
+    ]
   },
   {
     "areas": [
       "Whitehorse",
       "Manningham",
-      "Maroondah"
+      "Maroondah",
+      "Yarra Ranges"
     ],
-    "coverage": "Regional candidate — confirm service and address with intake",
+    "coverage": "Historical Yarra Ranges CHSP transfer identified; Eastern Metro candidate for other listed councils. Confirm present service and address.",
     "phone": "1300 698 624",
     "email": "hello@vmch.com.au",
     "address": "",
@@ -866,7 +936,7 @@
     "language": "Specific languages not established",
     "languages": [],
     "otherFunding": "Support at Home",
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
@@ -885,12 +955,19 @@
       {
         "label": "Original My Aged Care listing — verify manually",
         "url": "https://www.myagedcare.gov.au/find-a-provider/search/32jyb537-villa-maria-catholic-homes-limited/help-at-home/vmch-eastern-metro-chsp-1x7yn7j1q0"
+      },
+      {
+        "label": "2022 Yarra Ranges transfer of aged care services — industry report",
+        "url": "https://www.theweeklysource.com.au/vmch-and-micare-to-take-over-aged-care-services-from-yarra-ranges-council/"
       }
     ],
     "service": "Domestic assistance",
     "funding": "listed",
     "notes": "Provider advertises CHSP domestic assistance; confirm local funding.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": [
+      "Yarra Ranges"
+    ]
   },
   {
     "areas": [
@@ -930,7 +1007,8 @@
     "service": "Community transport",
     "funding": "listed",
     "notes": "Provider advertises CHSP transport; confirm local funding and trip limits.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "areas": [
@@ -970,7 +1048,8 @@
     "service": "Personal care",
     "funding": "listed",
     "notes": "CHSP personal care advertised; local allocation unknown.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "areas": [
@@ -1010,7 +1089,8 @@
     "service": "Domestic assistance",
     "funding": "listed",
     "notes": "CHSP domestic assistance advertised; confirm local allocation.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "areas": [
@@ -1050,15 +1130,19 @@
     "service": "In-home respite",
     "funding": "listed",
     "notes": "Provider explicitly lists flexible in-home respite under CHSP; confirm local intake.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "areas": [
       "Whitehorse",
       "Manningham",
-      "Maroondah"
+      "Maroondah",
+      "Knox",
+      "Boroondara",
+      "Yarra Ranges"
     ],
-    "coverage": "Eastern Suburbs listed for flexible respite; confirm exact LGA and in-home delivery",
+    "coverage": "Eastern Suburbs and Yarra Valley are listed for flexible respite; confirm address and in-home service.",
     "phone": "1300 236 382",
     "email": "",
     "address": "",
@@ -1066,7 +1150,7 @@
     "language": "Specific languages not established",
     "languages": [],
     "otherFunding": "Support at Home; ask about private fees",
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
@@ -1082,7 +1166,8 @@
     "service": "In-home respite",
     "funding": "listed",
     "notes": "Eastern Suburbs is listed for flexible respite, not for personal care or domestic assistance.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "areas": [
@@ -1113,7 +1198,11 @@
     "service": "In-home respite",
     "funding": "listed",
     "notes": "In-home flexible respite listed within CHSP-subsidised ageing programs; confirm allocation.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": [
+      "Whitehorse",
+      "Manningham"
+    ]
   },
   {
     "areas": [
@@ -1144,15 +1233,20 @@
     "service": "Community transport",
     "funding": "listed",
     "notes": "Volunteer transport listed within ageing programs; confirm trip purpose and funding.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": [
+      "Whitehorse",
+      "Manningham"
+    ]
   },
   {
     "areas": [
       "Whitehorse",
       "Manningham",
-      "Maroondah"
+      "Maroondah",
+      "Yarra Ranges"
     ],
-    "coverage": "Eastern Melbourne transport; Manningham council partnership may differ from CHSP transport. Confirm council and trip eligibility.",
+    "coverage": "Eastern Metro and Yarra Ranges transport advertised. Specific CHSP trip eligibility and council funding vary; Manningham arrangement may be council funded.",
     "phone": "03 9870 7822",
     "email": "info@ev.org.au",
     "address": "Unit 1, 36–40 New Street, Ringwood VIC 3134",
@@ -1160,7 +1254,7 @@
     "language": "Specific languages not established",
     "languages": [],
     "otherFunding": "Not established",
-    "checked": "2026-12-11",
+    "checked": "2026-12-15",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
@@ -1179,12 +1273,17 @@
       {
         "label": "Maroondah council transport information",
         "url": "https://www.maroondah.vic.gov.au/Community-support-business/Community-health-safety-and-wellbeing/Community-Wellbeing/Community-support-and-relief-agencies"
+      },
+      {
+        "label": "Yarra Ranges Council EV community transport",
+        "url": "https://www.yarraranges.vic.gov.au/Explore-Yarra-Ranges/Special-interest-groups/Community-directory/EV-Connecting-Communities"
       }
     ],
     "service": "Community transport",
     "funding": "listed",
     "notes": "CHSP transport reported historically. Manningham arrangements may be a separate council program; confirm funding.",
-    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding"
+    "fundingEvidence": "Provider-published CHSP service evidence; confirm current local funding",
+    "publishedAreas": []
   },
   {
     "areas": [
@@ -1224,7 +1323,8 @@
     "service": "Personal care",
     "funding": "unconfirmed",
     "notes": "Personal care and CHSP advertised generally; service-specific Eastern Metro funding not independently established.",
-    "fundingEvidence": "Funding or service-specific regional evidence incomplete"
+    "fundingEvidence": "Funding or service-specific regional evidence incomplete",
+    "publishedAreas": []
   },
   {
     "areas": [
@@ -1264,7 +1364,8 @@
     "service": "Domestic assistance",
     "funding": "unconfirmed",
     "notes": "Domestic assistance advertised generally; confirm CHSP funding.",
-    "fundingEvidence": "Funding or service-specific regional evidence incomplete"
+    "fundingEvidence": "Funding or service-specific regional evidence incomplete",
+    "publishedAreas": []
   },
   {
     "areas": [
@@ -1304,6 +1405,656 @@
     "service": "Domestic assistance",
     "funding": "unconfirmed",
     "notes": "Domestic assistance advertised in eastern Melbourne; independent CHSP service confirmation pending.",
-    "fundingEvidence": "Funding or service-specific regional evidence incomplete"
+    "fundingEvidence": "Funding or service-specific regional evidence incomplete",
+    "publishedAreas": []
+  },
+  {
+    "phone": "1300 236 382",
+    "email": "",
+    "address": "",
+    "contact": "CHSP enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home; ask about private fees",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "areas": [
+      "Yarra Ranges"
+    ],
+    "coverage": "Yarra Valley meal delivery listed by provider; local Yarra Ranges directory identifies Benetas. Confirm suburb and delivery schedule.",
+    "catchmentStatus": "published LGA",
+    "id": "benetas",
+    "name": "Benetas",
+    "sources": [
+      {
+        "label": "Benetas CHSP services by region",
+        "url": "https://www.benetas.com.au/home-care/chsp"
+      },
+      {
+        "label": "Yarra Ranges Council Benetas directory",
+        "url": "https://www.yarraranges.vic.gov.au/Explore-Yarra-Ranges/Special-interest-groups/Community-directory/Benetas"
+      },
+      {
+        "label": "Meals on Wheels Victoria — local directory",
+        "url": "https://mealsonwheelsvictoria.org.au/get-support/find-your-local-service/"
+      }
+    ],
+    "service": "Meals on Wheels",
+    "funding": "listed",
+    "notes": "Meals on Wheels via meal delivery partner; ask about service coverage.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [
+      "Yarra Ranges"
+    ]
+  },
+  {
+    "phone": "03 9298 7373",
+    "email": "",
+    "address": "",
+    "contact": "Food services team",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Not established",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "knoxcouncil",
+    "name": "Knox City Council",
+    "areas": [
+      "Knox"
+    ],
+    "publishedAreas": [
+      "Knox"
+    ],
+    "sources": [
+      {
+        "label": "Council meal delivery",
+        "url": "https://www.knox.vic.gov.au/our-services/children-family-and-community-services/seniors-and-over-55s/home-services/meal-delivery-services"
+      },
+      {
+        "label": "Council CHSP vs council-funded programs",
+        "url": "https://www.knox.vic.gov.au/our-services/children-family-and-community-services/seniors-and-over-55s/services-65-years-and-over"
+      }
+    ],
+    "service": "Meals on Wheels",
+    "funding": "listed",
+    "coverage": "Knox residents — council CHSP meal delivery.",
+    "notes": "Council identifies meal delivery as CHSP; community transport is separately council-funded and is not a CHSP match.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "catchmentStatus": "published LGA"
+  },
+  {
+    "phone": "03 9278 4777",
+    "email": "",
+    "address": "8 Inglesby Road, Camberwell VIC 3124 (council office)",
+    "contact": "Community transport bookings",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Not established",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "boroondaracouncil",
+    "name": "City of Boroondara",
+    "areas": [
+      "Boroondara"
+    ],
+    "publishedAreas": [
+      "Boroondara"
+    ],
+    "sources": [
+      {
+        "label": "Council community bus and medical transport",
+        "url": "https://www.boroondara.vic.gov.au/community/seniors/services-seniors/help-getting-around"
+      }
+    ],
+    "service": "Community transport",
+    "funding": "listed",
+    "coverage": "Boroondara community bus and medical appointment transport; confirm home address and trip.",
+    "notes": "Medical trips need advance booking; council specifies at least two weeks. CHSP approval required.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "catchmentStatus": "published LGA"
+  },
+  {
+    "phone": "03 5911 6000",
+    "email": "hicci@hicci.org.au",
+    "address": "231 Maroondah Highway, Healesville VIC 3777",
+    "contact": "Transport enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Not established",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "hicci",
+    "name": "Healesville Interchurch Community Care (HICCI)",
+    "areas": [
+      "Yarra Ranges"
+    ],
+    "publishedAreas": [
+      "Yarra Ranges"
+    ],
+    "sources": [
+      {
+        "label": "Transport assistance",
+        "url": "https://www.hicci.org.au/transport-assistance"
+      },
+      {
+        "label": "Provider contact",
+        "url": "https://www.hicci.org.au/contact"
+      },
+      {
+        "label": "Yarra Ranges Council CHSP transport directory",
+        "url": "https://www.yarraranges.vic.gov.au/Explore-Yarra-Ranges/Special-interest-groups/Community-directory/Healesville-Interchurch-Community-Care-Inc.-HICCI"
+      }
+    ],
+    "service": "Community transport",
+    "funding": "listed",
+    "coverage": "Healesville and surrounding Yarra Valley localities; not necessarily all Yarra Ranges.",
+    "notes": "Volunteer transport for appointments and community access; confirm pickup area and dates.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "catchmentStatus": "published LGA"
+  },
+  {
+    "phone": "1300 064 064",
+    "email": "",
+    "address": "",
+    "contact": "Home support enquiries",
+    "language": "Multicultural home support; ask about staff language",
+    "languages": [],
+    "otherFunding": "Support at Home; private",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "micare",
+    "name": "MiCare",
+    "areas": [
+      "Knox",
+      "Yarra Ranges"
+    ],
+    "sources": [
+      {
+        "label": "MiCare CHSP home support and intake",
+        "url": "https://www.micare.com.au/home-support-program/"
+      },
+      {
+        "label": "2022 Yarra Ranges transfer of aged care services — industry report",
+        "url": "https://www.theweeklysource.com.au/vmch-and-micare-to-take-over-aged-care-services-from-yarra-ranges-council/"
+      },
+      {
+        "label": "Original My Aged Care listing — check manually",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/wx1j0mqvz-micare-ltd/commonwealth-home-support-program/micare-chsp-eastern-ckpwk517v"
+      }
+    ],
+    "service": "Domestic assistance",
+    "funding": "listed",
+    "coverage": "Knox and Yarra Ranges are local candidates; provider CHSP home support and historical Yarra Ranges transfer evidence.",
+    "notes": "Open the original service listing to verify local funding. No MAC directory content reproduced.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [
+      "Yarra Ranges"
+    ],
+    "catchmentStatus": "needs confirmation"
+  },
+  {
+    "phone": "1300 064 064",
+    "email": "",
+    "address": "",
+    "contact": "Home support enquiries",
+    "language": "Multicultural home support; ask about staff language",
+    "languages": [],
+    "otherFunding": "Support at Home; private",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "micare",
+    "name": "MiCare",
+    "areas": [
+      "Yarra Ranges"
+    ],
+    "sources": [
+      {
+        "label": "MiCare CHSP home support and intake",
+        "url": "https://www.micare.com.au/home-support-program/"
+      },
+      {
+        "label": "2022 Yarra Ranges transfer of aged care services — industry report",
+        "url": "https://www.theweeklysource.com.au/vmch-and-micare-to-take-over-aged-care-services-from-yarra-ranges-council/"
+      },
+      {
+        "label": "Original My Aged Care listing — check manually",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/wx1j0mqvz-micare-ltd/commonwealth-home-support-program/micare-chsp-eastern-ckpwk517v"
+      }
+    ],
+    "service": "Personal care",
+    "funding": "listed",
+    "coverage": "Yarra Ranges historical transfer; confirm current local allocation.",
+    "notes": "Provider advertises CHSP personal care; Knox not added to this service without specific evidence.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [
+      "Yarra Ranges"
+    ],
+    "catchmentStatus": "published LGA"
+  },
+  {
+    "phone": "03 8573 4980",
+    "email": "intake@mecwacare.org.au",
+    "address": "1287 Malvern Road, Malvern VIC 3144 (corporate office)",
+    "contact": "CHSP home care intake",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "mecwacare",
+    "name": "mecwacare",
+    "areas": [
+      "Boroondara"
+    ],
+    "sources": [
+      {
+        "label": "Provider CHSP services and intake",
+        "url": "https://www.mecwacare.org.au/services/home-care/commonwealth-home-support-program/"
+      },
+      {
+        "label": "Boroondara 2022 CHSP transfer — council statement republished",
+        "url": "https://www.miragenews.com/transition-support-for-aged-care-services-in-834222/"
+      }
+    ],
+    "service": "Personal care",
+    "funding": "listed",
+    "coverage": "Boroondara historical CHSP transfer; confirm present local intake.",
+    "notes": "Current provider page lists personal care.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [
+      "Boroondara"
+    ],
+    "catchmentStatus": "published LGA"
+  },
+  {
+    "phone": "03 8573 4980",
+    "email": "intake@mecwacare.org.au",
+    "address": "1287 Malvern Road, Malvern VIC 3144 (corporate office)",
+    "contact": "CHSP home care intake",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "mecwacare",
+    "name": "mecwacare",
+    "areas": [
+      "Boroondara"
+    ],
+    "sources": [
+      {
+        "label": "Provider CHSP services and intake",
+        "url": "https://www.mecwacare.org.au/services/home-care/commonwealth-home-support-program/"
+      },
+      {
+        "label": "Boroondara 2022 CHSP transfer — council statement republished",
+        "url": "https://www.miragenews.com/transition-support-for-aged-care-services-in-834222/"
+      }
+    ],
+    "service": "Domestic assistance",
+    "funding": "listed",
+    "coverage": "Boroondara historical CHSP transfer; confirm current catchment and funding.",
+    "notes": "Current provider page lists domestic assistance.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [
+      "Boroondara"
+    ],
+    "catchmentStatus": "published LGA"
+  },
+  {
+    "phone": "03 8573 4980",
+    "email": "intake@mecwacare.org.au",
+    "address": "1287 Malvern Road, Malvern VIC 3144 (corporate office)",
+    "contact": "CHSP home care intake",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "mecwacare",
+    "name": "mecwacare",
+    "areas": [
+      "Boroondara"
+    ],
+    "sources": [
+      {
+        "label": "Provider CHSP services and intake",
+        "url": "https://www.mecwacare.org.au/services/home-care/commonwealth-home-support-program/"
+      },
+      {
+        "label": "Boroondara 2022 CHSP transfer — council statement republished",
+        "url": "https://www.miragenews.com/transition-support-for-aged-care-services-in-834222/"
+      }
+    ],
+    "service": "In-home respite",
+    "funding": "listed",
+    "coverage": "Boroondara regional candidate; confirm in-home respite and current CHSP allocation.",
+    "notes": "Provider lists planned respite; verify home delivery rather than centre-based.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [],
+    "catchmentStatus": "needs confirmation"
+  },
+  {
+    "phone": "03 5968 3895 (option 2)",
+    "email": "admin@fernlea.com.au",
+    "address": "149 Emerald Monbulk Road, Emerald VIC 3782 (day centre; confirm visits)",
+    "contact": "Client services and administration",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "fernlea",
+    "name": "Fernlea Community Care",
+    "areas": [
+      "Knox",
+      "Yarra Ranges"
+    ],
+    "publishedAreas": [
+      "Knox",
+      "Yarra Ranges"
+    ],
+    "sources": [
+      {
+        "label": "Provider in-home CHSP services, catchments and contacts",
+        "url": "https://www.fernlea.com.au/inhomecare"
+      }
+    ],
+    "service": "Personal care",
+    "funding": "listed",
+    "coverage": "Provider advertises home care in Knox and Yarra Ranges; confirm CHSP allocation for the address.",
+    "notes": "In-home personal care is described on provider site.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "catchmentStatus": "published LGA"
+  },
+  {
+    "phone": "03 5968 3895 (option 2)",
+    "email": "admin@fernlea.com.au",
+    "address": "149 Emerald Monbulk Road, Emerald VIC 3782 (day centre; confirm visits)",
+    "contact": "Client services and administration",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "fernlea",
+    "name": "Fernlea Community Care",
+    "areas": [
+      "Knox",
+      "Yarra Ranges"
+    ],
+    "publishedAreas": [
+      "Knox",
+      "Yarra Ranges"
+    ],
+    "sources": [
+      {
+        "label": "Provider in-home CHSP services, catchments and contacts",
+        "url": "https://www.fernlea.com.au/inhomecare"
+      }
+    ],
+    "service": "Domestic assistance",
+    "funding": "listed",
+    "coverage": "Provider advertises household support in Knox and Yarra Ranges; confirm CHSP allocation.",
+    "notes": "Provider lists help with household tasks under its in-home services.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "catchmentStatus": "published LGA"
+  },
+  {
+    "phone": "03 5968 3895 (option 2)",
+    "email": "admin@fernlea.com.au",
+    "address": "149 Emerald Monbulk Road, Emerald VIC 3782 (day centre; confirm visits)",
+    "contact": "Client services and administration",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "fernlea",
+    "name": "Fernlea Community Care",
+    "areas": [
+      "Knox",
+      "Yarra Ranges"
+    ],
+    "publishedAreas": [
+      "Knox",
+      "Yarra Ranges"
+    ],
+    "sources": [
+      {
+        "label": "Provider in-home CHSP services, catchments and contacts",
+        "url": "https://www.fernlea.com.au/inhomecare"
+      }
+    ],
+    "service": "In-home respite",
+    "funding": "listed",
+    "coverage": "Provider advertises respite at home in Knox and Yarra Ranges; confirm local capacity.",
+    "notes": "In-home respite explicitly described.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "catchmentStatus": "published LGA"
+  },
+  {
+    "phone": "1300 650 803",
+    "email": "",
+    "address": "",
+    "contact": "Aged care enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home; private",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "silverchain",
+    "name": "Silverchain",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
+    ],
+    "sources": [
+      {
+        "label": "CHSP funding and service list",
+        "url": "https://silverchain.org.au/getting-started/funding-for-in-home-aged-care/commonwealth-home-support-program-chsp"
+      },
+      {
+        "label": "Provider service and geographic coverage",
+        "url": "https://silverchain.org.au/our-services/in-home-aged-care-services/personal-care"
+      }
+    ],
+    "service": "Personal care",
+    "funding": "unconfirmed",
+    "coverage": "Provider advertises Victorian service coverage across the six councils; service-specific CHSP allocation not established.",
+    "notes": "Confirm whether this service is currently funded locally and accepting referrals.",
+    "fundingEvidence": "Specific CHSP service funding not established",
+    "publishedAreas": [],
+    "catchmentStatus": "needs confirmation"
+  },
+  {
+    "phone": "1300 650 803",
+    "email": "",
+    "address": "",
+    "contact": "Aged care enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home; private",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "silverchain",
+    "name": "Silverchain",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
+    ],
+    "sources": [
+      {
+        "label": "CHSP funding and service list",
+        "url": "https://silverchain.org.au/getting-started/funding-for-in-home-aged-care/commonwealth-home-support-program-chsp"
+      },
+      {
+        "label": "Provider service and geographic coverage",
+        "url": "https://silverchain.org.au/our-services/in-home-aged-care-services/domestic-assistance"
+      }
+    ],
+    "service": "Domestic assistance",
+    "funding": "listed",
+    "coverage": "Provider advertises Victorian service coverage across the six councils; service-specific CHSP allocation not established.",
+    "notes": "Confirm whether this service is currently funded locally and accepting referrals.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [],
+    "catchmentStatus": "needs confirmation"
+  },
+  {
+    "phone": "1300 650 803",
+    "email": "",
+    "address": "",
+    "contact": "Aged care enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home; private",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "silverchain",
+    "name": "Silverchain",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
+    ],
+    "sources": [
+      {
+        "label": "CHSP funding and service list",
+        "url": "https://silverchain.org.au/getting-started/funding-for-in-home-aged-care/commonwealth-home-support-program-chsp"
+      },
+      {
+        "label": "Provider service and geographic coverage",
+        "url": "https://silverchain.org.au/our-services/in-home-aged-care-services/respite"
+      }
+    ],
+    "service": "In-home respite",
+    "funding": "listed",
+    "coverage": "Provider advertises Victorian service coverage across the six councils; service-specific CHSP allocation not established.",
+    "notes": "Confirm whether this service is currently funded locally and accepting referrals.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [],
+    "catchmentStatus": "needs confirmation"
+  },
+  {
+    "phone": "1300 650 803",
+    "email": "",
+    "address": "",
+    "contact": "Aged care enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home; private",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "silverchain",
+    "name": "Silverchain",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
+    ],
+    "sources": [
+      {
+        "label": "CHSP funding and service list",
+        "url": "https://silverchain.org.au/getting-started/funding-for-in-home-aged-care/commonwealth-home-support-program-chsp"
+      },
+      {
+        "label": "Provider service and geographic coverage",
+        "url": "https://silverchain.org.au/our-services/in-home-aged-care-services/transport"
+      }
+    ],
+    "service": "Community transport",
+    "funding": "listed",
+    "coverage": "Provider advertises Victorian service coverage across the six councils; service-specific CHSP allocation not established.",
+    "notes": "Confirm whether this service is currently funded locally and accepting referrals.",
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [],
+    "catchmentStatus": "needs confirmation"
+  },
+  {
+    "phone": "1300 003 224",
+    "email": "",
+    "address": "",
+    "contact": "Aged care enquiries",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "checked": "2026-12-15",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "availabilityChecked": null,
+    "id": "each",
+    "name": "Each",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
+    ],
+    "sources": [
+      {
+        "label": "Provider home support and catchment",
+        "url": "https://www.each.com.au/services/aged-care-support-at-home-vic"
+      },
+      {
+        "label": "Yarra Ranges Council community health contact",
+        "url": "https://www.yarraranges.vic.gov.au/Our-services/Health-and-wellbeing/Community-relief-and-support-agencies/Community-health-services"
+      }
+    ],
+    "service": "In-home respite",
+    "funding": "unconfirmed",
+    "coverage": "Home respite and six councils advertised; CHSP allocation not independently established.",
+    "notes": "Ask whether the requested approval can be accepted.",
+    "fundingEvidence": "Specific CHSP service funding not established",
+    "publishedAreas": [],
+    "catchmentStatus": "needs confirmation"
   }
 ]
