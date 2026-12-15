@@ -2,9 +2,9 @@
 Personal CHSP provider discovery and research tool
 
 
-## Personal research pilot (v0.3)
+## Personal research pilot (v0.4)
 
-Static browser-only provider discovery and printable shortlists for Whitehorse, Manningham and Maroondah. Services: personal care, Meals on Wheels, domestic assistance, in-home respite and community transport. No patient-identifying information, analytics, provider endorsements or live availability claims. Searches and selections remain in memory. Do not use patient details, referral codes or case notes.
+Static browser-only provider discovery and printable shortlists for Whitehorse, Manningham, Maroondah, Knox, Yarra Ranges and Boroondara. Services: personal care, Meals on Wheels, domestic assistance, in-home respite and community transport. No patient-identifying information, analytics, provider endorsements or live availability claims. Searches and selections remain in memory. Do not use patient details, referral codes or case notes.
 
 `providers.json` is the centrally maintained seed; `index.html` loads it on opening. Sources are linked for manual verification. The records are independently authored research summaries and basic contact facts, not a copy of the My Aged Care directory. No automated MAC access. Confirm funding, catchment, availability and contact details directly; records are incomplete and the pilot is not approved for clinical deployment. Public data reuse review is limited; verify source permissions before scaling. No hospital or government endorsement.
 
@@ -21,3 +21,25 @@ Compact expandable results. Service records retain separate funding and catchmen
 ## v0.3 — 15 December 2026
 
 Scope: six municipalities identified in Eastern Health's Community Participation Plan 2025–26, p.15 (https://www.easternhealth.org.au/wp-content/uploads/2025/02/Community_Participation_Plan_2025-26.pdf#page=15): Boroondara, Knox, Manningham, Maroondah, Whitehorse, Yarra Ranges. These are directory research boundaries, not a hospital endorsement or exhaustive discharge catchment. `publishedAreas` stores area-specific local evidence (which may be historical or partial); `areas` also includes regional candidates. Current address, service funding and capacity always require confirmation. No new service categories, no patient data. Some hospital programs have different catchments. Council-funded Knox transport is intentionally not included as CHSP. No automated MAC access or live vacancy feeds.
+
+
+## v0.4 — postcode lookup and print cleanup
+
+Postcode is the primary location input. Static, manually compiled approximate postcode-to-council lookup from G-NAF-derived NearFinder council pages (checked 15 December 2026). No address entry, external lookup requests, persistent storage or paid service. Single candidates are selected automatically; known cross-council postcodes require a council choice, including known out-of-scope overlaps. Unmapped postcodes return no match, with a manual browse option and a link to https://www.vic.gov.au/know-your-council. This is not a comprehensive address-level boundary dataset; verify addresses near boundaries and use manual override if needed. Provider data unchanged. Print title is neutral, prepared date appears once; browser-generated headers/footers must be disabled in print settings for no title/URL/date from the browser. Full print redesign deferred.
+
+### Postcode source attribution
+
+Incorporates or developed using G-NAF © Geoscape Australia licensed by the Commonwealth of Australia under the Open Geo-coded National Address File (G-NAF) End User Licence Agreement. Local government areas: Australian Bureau of Statistics (ASGS Edition 3), CC BY 4.0. Lookup manually compiled from these public council pages; not official address verification:
+- https://postcodes.nearfinderau.com/vic/council/whitehorse
+- https://postcodes.nearfinderau.com/vic/council/manningham
+- https://postcodes.nearfinderau.com/vic/council/maroondah
+- https://postcodes.nearfinderau.com/vic/council/knox
+- https://postcodes.nearfinderau.com/vic/council/yarra-ranges
+- https://postcodes.nearfinderau.com/vic/council/boroondara
+- https://postcodes.nearfinderau.com/vic/council/monash
+- https://postcodes.nearfinderau.com/vic/council/nillumbik
+- https://postcodes.nearfinderau.com/vic/council/stonnington
+- https://postcodes.nearfinderau.com/vic/council/cardinia
+- https://postcodes.nearfinderau.com/vic/council/casey
+- https://postcodes.nearfinderau.com/vic/council/murrindindi
+- https://postcodes.nearfinderau.com/vic/council/mansfield
