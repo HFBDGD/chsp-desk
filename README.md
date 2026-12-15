@@ -2,7 +2,7 @@
 Personal CHSP provider discovery and research tool
 
 
-## Personal research pilot (v0.4)
+## Personal research pilot (v0.5)
 
 Static browser-only provider discovery and printable shortlists for Whitehorse, Manningham, Maroondah, Knox, Yarra Ranges and Boroondara. Services: personal care, Meals on Wheels, domestic assistance, in-home respite and community transport. No patient-identifying information, analytics, provider endorsements or live availability claims. Searches and selections remain in memory. Do not use patient details, referral codes or case notes.
 
@@ -43,3 +43,8 @@ Incorporates or developed using G-NAF © Geoscape Australia licensed by the Comm
 - https://postcodes.nearfinderau.com/vic/council/casey
 - https://postcodes.nearfinderau.com/vic/council/murrindindi
 - https://postcodes.nearfinderau.com/vic/council/mansfield
+
+
+## v0.5 — Modern Resource Directory handout
+
+Patient-facing A4 portrait handouts use the user-supplied independent design standard: Lato, deep blue #003D68, restrained yellow #FFCD32, white background, 22pt title, 14pt section headings, 12pt body, 17pt phone numbers, 14mm margins, two-column provider entries (contact and service information), up to two provider groups per page where they fit. Long entries and the contact guide may need extra pages rather than shrinking the text. Source-linked website domains, clickable telephone/email links and selectable text. One prepared date at the end. No hospital branding or implied endorsement. Browser print settings: A4, normal scale, headers/footers off, backgrounds on. Lato is self-hosted from https://github.com/google/fonts/tree/main/ofl/lato under SIL OFL 1.1, with license included. Arial fallback if blocked. Provider data and postcode workflow unchanged. Physical printing and browser pagination require further testing; verify provider contact and service details before distribution.
