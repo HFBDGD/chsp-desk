@@ -101,19 +101,22 @@
       "Maroondah",
       "Knox",
       "Yarra Ranges",
-      "Boroondara"
+      "Boroondara",
+      "Yarra",
+      "Stonnington"
     ],
     "coverage": "Metropolitan Melbourne service advertised; verify CHSP funding and specific address in each council.",
     "phone": "03 9480 7000",
     "email": "info@adec.org.au",
     "address": "Level 1, U22/855 Plenty Road, South Morang VIC 3752 (office)",
     "contact": "General enquiries",
-    "language": "Multicultural support and bilingual staff; ask about the requested language",
+    "language": "Multicultural and bilingual support. Provider advertises Mandarin for Support at Home/NDIS; Hindi in aged-care brochure. Confirm language for CHSP specifically.",
     "languages": [
-      "Hindi"
+      "Hindi",
+      "Mandarin"
     ],
     "otherFunding": "Support at Home",
-    "notes": "Hindi appears in the provider’s aged-care brochure; actual worker availability is unknown.",
+    "notes": "Hindi appears in the provider’s aged-care brochure; actual worker availability is unknown. Mandarin evidence is provider-level, not confirmation of a Mandarin-speaking CHSP worker.",
     "sources": [
       {
         "label": "CHSP services and contacts",
@@ -126,9 +129,17 @@
       {
         "label": "Brochures",
         "url": "https://adec.org.au/resources/brochure/"
+      },
+      {
+        "label": "Provider Mandarin-speaking aged care (Support at Home/NDIS; dialect evidence at provider level only)",
+        "url": "https://adec.org.au/services/aged-care-services/mandarin/"
+      },
+      {
+        "label": "My Aged Care — ADEC Community & Home Support CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/kjg2cb623-action-on-disability-within-ethnic-communities/help-at-home/adec-community-and-home-support-chsp-rdhbpfd75r"
       }
     ],
-    "checked": "2026-12-15",
+    "checked": "2026-12-27",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
@@ -676,19 +687,22 @@
       "Maroondah",
       "Knox",
       "Yarra Ranges",
-      "Boroondara"
+      "Boroondara",
+      "Yarra",
+      "Stonnington"
     ],
     "coverage": "Metropolitan Melbourne service advertised; verify CHSP funding and specific address in each council.",
     "phone": "03 9480 7000",
     "email": "info@adec.org.au",
     "address": "Level 1, U22/855 Plenty Road, South Morang VIC 3752 (office)",
     "contact": "General enquiries",
-    "language": "Multicultural support and bilingual staff; ask about the requested language",
+    "language": "Multicultural and bilingual support. Provider advertises Mandarin for Support at Home/NDIS; Hindi in aged-care brochure. Confirm language for CHSP specifically.",
     "languages": [
-      "Hindi"
+      "Hindi",
+      "Mandarin"
     ],
     "otherFunding": "Support at Home",
-    "notes": "Provider explicitly lists domestic assistance under CHSP; confirm coverage.",
+    "notes": "Provider explicitly lists domestic assistance under CHSP; confirm coverage. Mandarin evidence is provider-level, not confirmation of a Mandarin-speaking CHSP worker.",
     "sources": [
       {
         "label": "CHSP services and contacts",
@@ -701,9 +715,17 @@
       {
         "label": "Brochures",
         "url": "https://adec.org.au/resources/brochure/"
+      },
+      {
+        "label": "Provider Mandarin-speaking aged care (Support at Home/NDIS; dialect evidence at provider level only)",
+        "url": "https://adec.org.au/services/aged-care-services/mandarin/"
+      },
+      {
+        "label": "My Aged Care — ADEC Community & Home Support CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/kjg2cb623-action-on-disability-within-ethnic-communities/help-at-home/adec-community-and-home-support-chsp-rdhbpfd75r"
       }
     ],
-    "checked": "2026-12-15",
+    "checked": "2026-12-27",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "catchmentStatus": "needs confirmation",
@@ -1651,14 +1673,15 @@
     "language": "Specific languages not established",
     "languages": [],
     "otherFunding": "Support at Home",
-    "checked": "2026-12-15",
+    "checked": "2026-12-27",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "availabilityChecked": null,
     "id": "mecwacare",
     "name": "mecwacare",
     "areas": [
-      "Boroondara"
+      "Boroondara",
+      "Stonnington"
     ],
     "sources": [
       {
@@ -1668,12 +1691,16 @@
       {
         "label": "Boroondara 2022 CHSP transfer — council statement republished",
         "url": "https://www.miragenews.com/transition-support-for-aged-care-services-in-834222/"
+      },
+      {
+        "label": "mecwacare 2023–24 annual review — Stonnington CHSP client transition",
+        "url": "https://www.mecwacare.org.au/wp-content/uploads/2024/11/Annual-Review-23-24-O-LR-4.pdf#page=10"
       }
     ],
     "service": "Personal care",
     "funding": "listed",
-    "coverage": "Boroondara historical CHSP transfer; confirm present local intake.",
-    "notes": "Current provider page lists personal care.",
+    "coverage": "Boroondara historical CHSP transfer; confirm present local intake. Stonnington CHSP client transfer documented in 2023–24 annual review; confirm present local funding by service.",
+    "notes": "Current provider page lists personal care. Stonnington service-specific allocation and staff language need confirmation.",
     "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
     "publishedAreas": [
       "Boroondara"
@@ -1688,14 +1715,15 @@
     "language": "Specific languages not established",
     "languages": [],
     "otherFunding": "Support at Home",
-    "checked": "2026-12-15",
+    "checked": "2026-12-27",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "availabilityChecked": null,
     "id": "mecwacare",
     "name": "mecwacare",
     "areas": [
-      "Boroondara"
+      "Boroondara",
+      "Stonnington"
     ],
     "sources": [
       {
@@ -1705,12 +1733,16 @@
       {
         "label": "Boroondara 2022 CHSP transfer — council statement republished",
         "url": "https://www.miragenews.com/transition-support-for-aged-care-services-in-834222/"
+      },
+      {
+        "label": "mecwacare 2023–24 annual review — Stonnington CHSP client transition",
+        "url": "https://www.mecwacare.org.au/wp-content/uploads/2024/11/Annual-Review-23-24-O-LR-4.pdf#page=10"
       }
     ],
     "service": "Domestic assistance",
     "funding": "listed",
-    "coverage": "Boroondara historical CHSP transfer; confirm current catchment and funding.",
-    "notes": "Current provider page lists domestic assistance.",
+    "coverage": "Boroondara historical CHSP transfer; confirm current catchment and funding. Stonnington CHSP client transfer documented in 2023–24 annual review; confirm present local funding by service.",
+    "notes": "Current provider page lists domestic assistance. Stonnington service-specific allocation and staff language need confirmation.",
     "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
     "publishedAreas": [
       "Boroondara"
@@ -1725,14 +1757,15 @@
     "language": "Specific languages not established",
     "languages": [],
     "otherFunding": "Support at Home",
-    "checked": "2026-12-15",
+    "checked": "2026-12-27",
     "providerUpdated": null,
     "availability": "Unknown — confirm directly",
     "availabilityChecked": null,
     "id": "mecwacare",
     "name": "mecwacare",
     "areas": [
-      "Boroondara"
+      "Boroondara",
+      "Stonnington"
     ],
     "sources": [
       {
@@ -1742,12 +1775,16 @@
       {
         "label": "Boroondara 2022 CHSP transfer — council statement republished",
         "url": "https://www.miragenews.com/transition-support-for-aged-care-services-in-834222/"
+      },
+      {
+        "label": "mecwacare 2023–24 annual review — Stonnington CHSP client transition",
+        "url": "https://www.mecwacare.org.au/wp-content/uploads/2024/11/Annual-Review-23-24-O-LR-4.pdf#page=10"
       }
     ],
     "service": "In-home respite",
     "funding": "listed",
-    "coverage": "Boroondara regional candidate; confirm in-home respite and current CHSP allocation.",
-    "notes": "Provider lists planned respite; verify home delivery rather than centre-based.",
+    "coverage": "Boroondara regional candidate; confirm in-home respite and current CHSP allocation. Stonnington CHSP client transfer documented in 2023–24 annual review; confirm present local funding by service.",
+    "notes": "Provider lists planned respite; verify home delivery rather than centre-based. Stonnington service-specific allocation and staff language need confirmation.",
     "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
     "publishedAreas": [],
     "catchmentStatus": "needs confirmation"
@@ -2056,5 +2093,909 @@
     "fundingEvidence": "Specific CHSP service funding not established",
     "publishedAreas": [],
     "catchmentStatus": "needs confirmation"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra"
+    ],
+    "coverage": "City of Yarra residents, subject to CHSP eligibility and intake.",
+    "phone": "03 9205 5285",
+    "email": "homesupport@yarracity.vic.gov.au",
+    "address": "333 Bridge Road, Richmond VIC 3121 (council office)",
+    "contact": "Senior Support Services",
+    "language": "Ask about interpreter and language support; Chinese-speaking workers not established.",
+    "languages": [],
+    "otherFunding": "Not established",
+    "notes": "Home-delivered chilled meals, including dietary modifications; ask whether a culturally appropriate Chinese meal is available. Council retained meals after home-care transfer.",
+    "sources": [
+      {
+        "label": "Yarra Council — CHSP services and eligibility",
+        "url": "https://www.yarracity.vic.gov.au/residents/older-people/senior-support-services"
+      },
+      {
+        "label": "My Aged Care — Yarra City Council CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/nhnbwpb72-yarra-city-council/commonwealth-home-support-program"
+      },
+      {
+        "label": "Yarra Council 2025–26 annual report, retained CHSP community services",
+        "url": "https://www.yarracity.vic.gov.au/sites/default/files/2026-10/annual-report-2025-26.pdf#page=27"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "published LGA",
+    "availabilityChecked": null,
+    "fundingEvidence": "Council's current CHSP service page and 2025–26 annual report",
+    "publishedAreas": [
+      "Yarra"
+    ],
+    "id": "yarracouncil",
+    "name": "City of Yarra — Senior Support Services",
+    "service": "Meals on Wheels"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra"
+    ],
+    "coverage": "City of Yarra residents, subject to CHSP eligibility and intake.",
+    "phone": "03 9205 5285",
+    "email": "homesupport@yarracity.vic.gov.au",
+    "address": "333 Bridge Road, Richmond VIC 3121 (council office)",
+    "contact": "Senior Support Services",
+    "language": "Ask about interpreter and language support; Chinese-speaking workers not established.",
+    "languages": [],
+    "otherFunding": "Not established",
+    "notes": "Community bus supports access to Willowview Centre, organised activities and shopping trips. Confirm destination eligibility; do not assume medical transport.",
+    "sources": [
+      {
+        "label": "Yarra Council — CHSP services and eligibility",
+        "url": "https://www.yarracity.vic.gov.au/residents/older-people/senior-support-services"
+      },
+      {
+        "label": "My Aged Care — Yarra City Council CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/nhnbwpb72-yarra-city-council/commonwealth-home-support-program"
+      },
+      {
+        "label": "Yarra Council 2025–26 annual report, retained CHSP community services",
+        "url": "https://www.yarracity.vic.gov.au/sites/default/files/2026-10/annual-report-2025-26.pdf#page=27"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "published LGA",
+    "availabilityChecked": null,
+    "fundingEvidence": "Council's current CHSP service page and 2025–26 annual report",
+    "publishedAreas": [
+      "Yarra"
+    ],
+    "id": "yarracouncil",
+    "name": "City of Yarra — Senior Support Services",
+    "service": "Community transport"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra"
+    ],
+    "coverage": "City of Yarra residents, subject to CHSP eligibility and intake.",
+    "phone": "03 9205 5285",
+    "email": "homesupport@yarracity.vic.gov.au",
+    "address": "333 Bridge Road, Richmond VIC 3121 (council office)",
+    "contact": "Senior Support Services",
+    "language": "Ask about interpreter and language support; Chinese-speaking workers not established.",
+    "languages": [],
+    "otherFunding": "Not established",
+    "notes": "Council social groups and activities. Its 2025–26 annual report mentions supporting local Chinese seniors' groups; ask for a Chinese-speaking group referral (not necessarily a CHSP-funded group).",
+    "sources": [
+      {
+        "label": "Yarra Council — CHSP services and eligibility",
+        "url": "https://www.yarracity.vic.gov.au/residents/older-people/senior-support-services"
+      },
+      {
+        "label": "My Aged Care — Yarra City Council CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/nhnbwpb72-yarra-city-council/commonwealth-home-support-program"
+      },
+      {
+        "label": "Yarra Council 2025–26 annual report, retained CHSP community services",
+        "url": "https://www.yarracity.vic.gov.au/sites/default/files/2026-10/annual-report-2025-26.pdf#page=27"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "published LGA",
+    "availabilityChecked": null,
+    "fundingEvidence": "Council's current CHSP service page and 2025–26 annual report",
+    "publishedAreas": [
+      "Yarra"
+    ],
+    "id": "yarracouncil",
+    "name": "City of Yarra — Senior Support Services",
+    "service": "Social support"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra"
+    ],
+    "coverage": "Yarra Council transferred personal care, domestic assistance and respite clients to Mercy Health in 2024–25; confirm present intake for the specific service.",
+    "phone": "1300 478 776",
+    "email": "mpenquiries@mercy.com.au",
+    "address": "15 Tunaley Parade, Reservoir VIC 3073 (MAC-listed regional office)",
+    "contact": "Northern Metro home care",
+    "language": "Chinese language availability not established — request dialect-specific staff or interpreting support.",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "Ask about new CHSP referral codes, local funded allocation, availability and the required spoken language.",
+    "sources": [
+      {
+        "label": "Mercy Health CHSP",
+        "url": "https://home-care.mercyhealth.com.au/accessing-home-care/chsp/"
+      },
+      {
+        "label": "Yarra Council 2024 agenda — home care service types and transfer plan",
+        "url": "https://www.yarracity.vic.gov.au/sites/default/files/2024-05/20240312-council-agenda.pdf#page=10"
+      },
+      {
+        "label": "Yarra Council 2024–25 annual report — completed transfer",
+        "url": "https://www.yarracity.vic.gov.au/sites/default/files/2025-10/2024-25_Yarra_City_Council_Annual_Report.pdf#page=63"
+      },
+      {
+        "label": "My Aged Care — Northern Metro services",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/3tdg7t1hn-mercy-aged-and-community-care-ltd/help-at-home/mercy-health-home-care-services-northern-gfbllwgmtt"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "published LGA",
+    "availabilityChecked": null,
+    "fundingEvidence": "Local council documented CHSP home-care transfer; current referral acceptance needs confirmation",
+    "publishedAreas": [
+      "Yarra"
+    ],
+    "id": "mercy-yarra",
+    "name": "Mercy Health — Northern Metro Home Care",
+    "service": "Personal care"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra"
+    ],
+    "coverage": "Yarra Council transferred personal care, domestic assistance and respite clients to Mercy Health in 2024–25; confirm present intake for the specific service.",
+    "phone": "1300 478 776",
+    "email": "mpenquiries@mercy.com.au",
+    "address": "15 Tunaley Parade, Reservoir VIC 3073 (MAC-listed regional office)",
+    "contact": "Northern Metro home care",
+    "language": "Chinese language availability not established — request dialect-specific staff or interpreting support.",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "Ask about new CHSP referral codes, local funded allocation, availability and the required spoken language.",
+    "sources": [
+      {
+        "label": "Mercy Health CHSP",
+        "url": "https://home-care.mercyhealth.com.au/accessing-home-care/chsp/"
+      },
+      {
+        "label": "Yarra Council 2024 agenda — home care service types and transfer plan",
+        "url": "https://www.yarracity.vic.gov.au/sites/default/files/2024-05/20240312-council-agenda.pdf#page=10"
+      },
+      {
+        "label": "Yarra Council 2024–25 annual report — completed transfer",
+        "url": "https://www.yarracity.vic.gov.au/sites/default/files/2025-10/2024-25_Yarra_City_Council_Annual_Report.pdf#page=63"
+      },
+      {
+        "label": "My Aged Care — Northern Metro services",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/3tdg7t1hn-mercy-aged-and-community-care-ltd/help-at-home/mercy-health-home-care-services-northern-gfbllwgmtt"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "published LGA",
+    "availabilityChecked": null,
+    "fundingEvidence": "Local council documented CHSP home-care transfer; current referral acceptance needs confirmation",
+    "publishedAreas": [
+      "Yarra"
+    ],
+    "id": "mercy-yarra",
+    "name": "Mercy Health — Northern Metro Home Care",
+    "service": "Domestic assistance"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra"
+    ],
+    "coverage": "Yarra Council transferred personal care, domestic assistance and respite clients to Mercy Health in 2024–25; confirm present intake for the specific service.",
+    "phone": "1300 478 776",
+    "email": "mpenquiries@mercy.com.au",
+    "address": "15 Tunaley Parade, Reservoir VIC 3073 (MAC-listed regional office)",
+    "contact": "Northern Metro home care",
+    "language": "Chinese language availability not established — request dialect-specific staff or interpreting support.",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "Ask about new CHSP referral codes, local funded allocation, availability and the required spoken language.",
+    "sources": [
+      {
+        "label": "Mercy Health CHSP",
+        "url": "https://home-care.mercyhealth.com.au/accessing-home-care/chsp/"
+      },
+      {
+        "label": "Yarra Council 2024 agenda — home care service types and transfer plan",
+        "url": "https://www.yarracity.vic.gov.au/sites/default/files/2024-05/20240312-council-agenda.pdf#page=10"
+      },
+      {
+        "label": "Yarra Council 2024–25 annual report — completed transfer",
+        "url": "https://www.yarracity.vic.gov.au/sites/default/files/2025-10/2024-25_Yarra_City_Council_Annual_Report.pdf#page=63"
+      },
+      {
+        "label": "My Aged Care — Northern Metro services",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/3tdg7t1hn-mercy-aged-and-community-care-ltd/help-at-home/mercy-health-home-care-services-northern-gfbllwgmtt"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "published LGA",
+    "availabilityChecked": null,
+    "fundingEvidence": "Local council documented CHSP home-care transfer; current referral acceptance needs confirmation",
+    "publishedAreas": [
+      "Yarra"
+    ],
+    "id": "mercy-yarra",
+    "name": "Mercy Health — Northern Metro Home Care",
+    "service": "In-home respite"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra",
+      "Stonnington",
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
+    ],
+    "coverage": "VIC CHSP service listing; exact funded catchment (including Richmond) is not published. Confirm postcode and referral code.",
+    "phone": "03 8820 0008",
+    "email": "chsp@activecg.com.au",
+    "address": "4 Watts Street, Box Hill VIC 3128 (office)",
+    "contact": "Victorian CHSP intake",
+    "language": "Provider advertises Cantonese, Mandarin, Arabic, Vietnamese and Korean. Check the worker's spoken language and availability for this service.",
+    "languages": [
+      "Cantonese",
+      "Mandarin",
+      "Arabic",
+      "Vietnamese",
+      "Korean"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "MAC search index and provider CHSP listing identify domestic assistance; confirm the listing directly and current Richmond allocation.",
+    "sources": [
+      {
+        "label": "Provider multilingual service description",
+        "url": "https://activecg.com.au/index.php/"
+      },
+      {
+        "label": "Provider Chinese-language website and CHSP contact",
+        "url": "https://www.activecg.com.au/zh-hans"
+      },
+      {
+        "label": "My Aged Care — VIC CHSP Domestic Assistance",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/rcmdyvndgy-d-e-g-pty-ltd/commonwealth-home-support-program/active-community-group-vic-chsp-domestic-sv96wt9fsw"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "My Aged Care VIC CHSP service-specific listing; funded local catchment must be verified",
+    "publishedAreas": [],
+    "id": "activecg",
+    "name": "Active Community Group (福華居家服務)",
+    "service": "Domestic assistance"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra",
+      "Stonnington",
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
+    ],
+    "coverage": "VIC CHSP service listing; exact funded catchment (including Richmond) is not published. Confirm postcode and referral code.",
+    "phone": "03 8820 0008",
+    "email": "chsp@activecg.com.au",
+    "address": "4 Watts Street, Box Hill VIC 3128 (office)",
+    "contact": "Victorian CHSP intake",
+    "language": "Provider advertises Cantonese, Mandarin, Arabic, Vietnamese and Korean. Check the worker's spoken language and availability for this service.",
+    "languages": [
+      "Cantonese",
+      "Mandarin",
+      "Arabic",
+      "Vietnamese",
+      "Korean"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "MAC lists direct and indirect transport. Confirm trips and funded local catchment.",
+    "sources": [
+      {
+        "label": "Provider multilingual service description",
+        "url": "https://activecg.com.au/index.php/"
+      },
+      {
+        "label": "Provider Chinese-language website and CHSP contact",
+        "url": "https://www.activecg.com.au/zh-hans"
+      },
+      {
+        "label": "My Aged Care — VIC CHSP Transport",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/rcmdyvndgy-d-e-g-pty-ltd/commonwealth-home-support-program/active-community-group-vic-chsp-transport-mdf026bvy0"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "My Aged Care VIC CHSP service-specific listing; funded local catchment must be verified",
+    "publishedAreas": [],
+    "id": "activecg",
+    "name": "Active Community Group (福華居家服務)",
+    "service": "Community transport"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara",
+      "Yarra",
+      "Stonnington"
+    ],
+    "coverage": "Metropolitan Melbourne service advertised; verify CHSP funding and specific address in each council.",
+    "phone": "03 9480 7000",
+    "email": "info@adec.org.au",
+    "address": "Level 1, U22/855 Plenty Road, South Morang VIC 3752 (office)",
+    "contact": "General enquiries",
+    "language": "Multicultural and bilingual support. Provider advertises Mandarin for Support at Home/NDIS; Hindi in aged-care brochure. Confirm language for CHSP specifically.",
+    "languages": [
+      "Hindi",
+      "Mandarin"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "ADEC's CHSP page explicitly lists transport. Mandarin language evidence relates to Support at Home/NDIS; ask if CHSP language matching is possible.",
+    "sources": [
+      {
+        "label": "CHSP services and contacts",
+        "url": "https://adec.org.au/services/aged-care-services/commonwealth-home-support-program/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://adec.org.au/contact/"
+      },
+      {
+        "label": "Brochures",
+        "url": "https://adec.org.au/resources/brochure/"
+      },
+      {
+        "label": "Provider Mandarin-speaking aged care (Support at Home/NDIS; dialect evidence at provider level only)",
+        "url": "https://adec.org.au/services/aged-care-services/mandarin/"
+      },
+      {
+        "label": "My Aged Care — ADEC Community & Home Support CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/kjg2cb623-action-on-disability-within-ethnic-communities/help-at-home/adec-community-and-home-support-chsp-rdhbpfd75r"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Provider explicitly lists transport under CHSP",
+    "publishedAreas": [],
+    "id": "adec",
+    "name": "ADEC",
+    "service": "Community transport"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara",
+      "Yarra",
+      "Stonnington"
+    ],
+    "coverage": "Metropolitan Melbourne service advertised; verify CHSP funding and specific address in each council.",
+    "phone": "03 9480 7000",
+    "email": "info@adec.org.au",
+    "address": "Level 1, U22/855 Plenty Road, South Morang VIC 3752 (office)",
+    "contact": "General enquiries",
+    "language": "Chinese wellbeing groups advertised; Mandarin for Support at Home/NDIS. Confirm CHSP group language and eligibility.",
+    "languages": [
+      "Chinese",
+      "Mandarin"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "Provider CHSP page lists social support groups; My Aged Care also identifies Chinese-language mental-health and wellbeing groups. Ask about suitable group criteria, location and dialect.",
+    "sources": [
+      {
+        "label": "CHSP services and contacts",
+        "url": "https://adec.org.au/services/aged-care-services/commonwealth-home-support-program/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://adec.org.au/contact/"
+      },
+      {
+        "label": "Brochures",
+        "url": "https://adec.org.au/resources/brochure/"
+      },
+      {
+        "label": "Provider Mandarin-speaking aged care (Support at Home/NDIS; dialect evidence at provider level only)",
+        "url": "https://adec.org.au/services/aged-care-services/mandarin/"
+      },
+      {
+        "label": "My Aged Care — ADEC Community & Home Support CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/kjg2cb623-action-on-disability-within-ethnic-communities/help-at-home/adec-community-and-home-support-chsp-rdhbpfd75r"
+      },
+      {
+        "label": "My Aged Care — ADEC Chinese/other wellbeing groups",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/kjg2cb623-action-on-disability-within-ethnic-communities/commonwealth-home-support-program/adec-mental-health-and-wellbeing-social-x02887sm9"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP social support program",
+    "publishedAreas": [],
+    "id": "adec",
+    "name": "ADEC",
+    "service": "Social support"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra",
+      "Stonnington"
+    ],
+    "coverage": "Northern and Southern Metro allied health advertised. Richmond is in Northern Metro; confirm exact funded catchment and available discipline.",
+    "phone": "03 9898 1965",
+    "email": "hacc@ccssci.org.au",
+    "address": "56–60 Rutland Road, Box Hill VIC 3128 (office)",
+    "contact": "Community aged care / CHSP intake",
+    "language": "Chinese-speaking community focus; confirm Cantonese or Mandarin for the requested program.",
+    "languages": [
+      "Chinese"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "Northern MAC listing includes allied health. Confirm specific clinician, discipline, language and referral code.",
+    "sources": [
+      {
+        "label": "Provider CHSP service and regional catchment",
+        "url": "https://ccssc.org.au/services/community-aged-care/commonwealth-home-support-program"
+      },
+      {
+        "label": "Provider Chinese-speaking community focus",
+        "url": "https://ccssc.org.au/about-us"
+      },
+      {
+        "label": "Provider contact",
+        "url": "https://ccssc.org.au/contact-us"
+      },
+      {
+        "label": "My Aged Care — CCSSC Northern CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/g3s1vd55-chinese-community-social-services-centre/commonwealth-home-support-program/chinese-community-social-services-centre-7scy2lq0vm"
+      },
+      {
+        "label": "Department of Health — Northern Metro aged care planning area (includes Richmond)",
+        "url": "https://www.health.gov.au/sites/default/files/documents/2020/01/2018-vic-aged-care-planning-regions-northern-metro-map-2_0.pdf"
+      },
+      {
+        "label": "My Aged Care — CCSSC Southern CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/g3429blnd-chinese-community-social-services-centre/commonwealth-home-support-program/chinese-community-social-services-centre-g3xmvx2gh0"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Provider publishes CHSP service and regional scope; confirm current postcode-specific funding",
+    "publishedAreas": [],
+    "id": "ccssc",
+    "name": "Chinese Community Social Services Centre (CCSSC)",
+    "service": "Allied health"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara",
+      "Stonnington"
+    ],
+    "coverage": "Eastern, Southern and Western Metro day centres advertised. Northern Metro (Richmond) is not advertised for this service; do not assume access.",
+    "phone": "03 9898 1965",
+    "email": "hacc@ccssci.org.au",
+    "address": "56–60 Rutland Road, Box Hill VIC 3128 (office)",
+    "contact": "Community aged care / CHSP intake",
+    "language": "Chinese-speaking community focus; confirm Cantonese or Mandarin for the requested program.",
+    "languages": [
+      "Chinese"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "Social support day centre with activities, centre meals and transport to/from centre (not a meals delivery or general transport service).",
+    "sources": [
+      {
+        "label": "Provider CHSP service and regional catchment",
+        "url": "https://ccssc.org.au/services/community-aged-care/commonwealth-home-support-program"
+      },
+      {
+        "label": "Provider Chinese-speaking community focus",
+        "url": "https://ccssc.org.au/about-us"
+      },
+      {
+        "label": "Provider contact",
+        "url": "https://ccssc.org.au/contact-us"
+      },
+      {
+        "label": "My Aged Care — CCSSC Eastern CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/wx0m4dt7-chinese-community-social-services-centre/commonwealth-home-support-program/chinese-community-social-services-centre-hmglxql7zh"
+      },
+      {
+        "label": "My Aged Care — CCSSC Southern CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/g3429blnd-chinese-community-social-services-centre/commonwealth-home-support-program/chinese-community-social-services-centre-g3xmvx2gh0"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Provider publishes CHSP service and regional scope; confirm current postcode-specific funding",
+    "publishedAreas": [],
+    "id": "ccssc",
+    "name": "Chinese Community Social Services Centre (CCSSC)",
+    "service": "Social support"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Stonnington"
+    ],
+    "coverage": "Southern Metro CHSP only advertised by provider; confirm Stonnington address and allocation. Richmond is Northern Metro and not listed.",
+    "phone": "03 9898 1965",
+    "email": "hacc@ccssci.org.au",
+    "address": "56–60 Rutland Road, Box Hill VIC 3128 (office)",
+    "contact": "Community aged care / CHSP intake",
+    "language": "Chinese-speaking community focus; confirm Cantonese or Mandarin for the requested program.",
+    "languages": [
+      "Chinese"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "Service includes household cleaning, shopping and linen support; not advertised for Northern Metro Richmond.",
+    "sources": [
+      {
+        "label": "Provider CHSP service and regional catchment",
+        "url": "https://ccssc.org.au/services/community-aged-care/commonwealth-home-support-program"
+      },
+      {
+        "label": "Provider Chinese-speaking community focus",
+        "url": "https://ccssc.org.au/about-us"
+      },
+      {
+        "label": "Provider contact",
+        "url": "https://ccssc.org.au/contact-us"
+      },
+      {
+        "label": "My Aged Care — CCSSC Southern CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/g3429blnd-chinese-community-social-services-centre/commonwealth-home-support-program/chinese-community-social-services-centre-g3xmvx2gh0"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Provider publishes CHSP service and regional scope; confirm current postcode-specific funding",
+    "publishedAreas": [],
+    "id": "ccssc",
+    "name": "Chinese Community Social Services Centre (CCSSC)",
+    "service": "Domestic assistance"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Stonnington"
+    ],
+    "coverage": "Southern and Western Metro flexible respite advertised; confirm Stonnington address and allocation. Richmond is not listed.",
+    "phone": "03 9898 1965",
+    "email": "hacc@ccssci.org.au",
+    "address": "56–60 Rutland Road, Box Hill VIC 3128 (office)",
+    "contact": "Community aged care / CHSP intake",
+    "language": "Chinese-speaking community focus; confirm Cantonese or Mandarin for the requested program.",
+    "languages": [
+      "Chinese"
+    ],
+    "otherFunding": "Support at Home",
+    "notes": "Provider describes flexible daytime or overnight in-home respite. Actual staff and funding to be confirmed.",
+    "sources": [
+      {
+        "label": "Provider CHSP service and regional catchment",
+        "url": "https://ccssc.org.au/services/community-aged-care/commonwealth-home-support-program"
+      },
+      {
+        "label": "Provider Chinese-speaking community focus",
+        "url": "https://ccssc.org.au/about-us"
+      },
+      {
+        "label": "Provider contact",
+        "url": "https://ccssc.org.au/contact-us"
+      },
+      {
+        "label": "My Aged Care — CCSSC Southern CHSP",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/g3429blnd-chinese-community-social-services-centre/commonwealth-home-support-program/chinese-community-social-services-centre-g3xmvx2gh0"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Provider publishes CHSP service and regional scope; confirm current postcode-specific funding",
+    "publishedAreas": [],
+    "id": "ccssc",
+    "name": "Chinese Community Social Services Centre (CCSSC)",
+    "service": "In-home respite"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Yarra"
+    ],
+    "coverage": "Preston CHSP social support centre; Richmond/Yarra eligibility and transport not published. Ask directly.",
+    "phone": "03 8685 8900",
+    "email": "preston@vecwsi.com.au",
+    "address": "359A High Street, Preston VIC 3072",
+    "contact": "Preston multicultural elderly welfare centre",
+    "language": "Chinese-focused centre with Cantonese opera and Chinese cultural activities. Confirm the actual group language/dialect.",
+    "languages": [
+      "Chinese"
+    ],
+    "otherFunding": "Not established",
+    "notes": "Culturally specific group and individual social support; not personal care or home-delivered meals.",
+    "sources": [
+      {
+        "label": "Provider Preston social activities/contact",
+        "url": "https://www.vecwsi.com.au/en/services"
+      },
+      {
+        "label": "My Aged Care — group and individual CHSP social support",
+        "url": "https://www.myagedcare.gov.au/find-a-provider/search/jrhfkqgbmz-victorian-elderly-chinese-welfare-society/commonwealth-home-support-program"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "My Aged Care lists CHSP group and individual social support",
+    "publishedAreas": [],
+    "id": "vecws",
+    "name": "Victorian Elderly Chinese Welfare Society — Preston",
+    "service": "Social support"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Stonnington"
+    ],
+    "coverage": "Stonnington CHSP client transition documented; specific funded service slots not confirmed.",
+    "phone": "03 8573 4980",
+    "email": "intake@mecwacare.org.au",
+    "address": "1287 Malvern Road, Malvern VIC 3144 (corporate office)",
+    "contact": "CHSP home care intake",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "Provider advertises this CHSP service; confirm current Stonnington funding and language.",
+    "sources": [
+      {
+        "label": "Provider CHSP services and intake",
+        "url": "https://www.mecwacare.org.au/services/home-care/commonwealth-home-support-program/"
+      },
+      {
+        "label": "mecwacare 2023–24 annual review — Stonnington CHSP client transition",
+        "url": "https://www.mecwacare.org.au/wp-content/uploads/2024/11/Annual-Review-23-24-O-LR-4.pdf#page=10"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [],
+    "id": "mecwacare",
+    "name": "mecwacare",
+    "service": "Meals on Wheels"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Stonnington"
+    ],
+    "coverage": "Stonnington CHSP client transition documented; specific funded service slots not confirmed.",
+    "phone": "03 8573 4980",
+    "email": "intake@mecwacare.org.au",
+    "address": "1287 Malvern Road, Malvern VIC 3144 (corporate office)",
+    "contact": "CHSP home care intake",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "Provider advertises this CHSP service; confirm current Stonnington funding and language.",
+    "sources": [
+      {
+        "label": "Provider CHSP services and intake",
+        "url": "https://www.mecwacare.org.au/services/home-care/commonwealth-home-support-program/"
+      },
+      {
+        "label": "mecwacare 2023–24 annual review — Stonnington CHSP client transition",
+        "url": "https://www.mecwacare.org.au/wp-content/uploads/2024/11/Annual-Review-23-24-O-LR-4.pdf#page=10"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [],
+    "id": "mecwacare",
+    "name": "mecwacare",
+    "service": "Community transport"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Stonnington"
+    ],
+    "coverage": "Stonnington CHSP client transition documented; specific funded service slots not confirmed.",
+    "phone": "03 8573 4980",
+    "email": "intake@mecwacare.org.au",
+    "address": "1287 Malvern Road, Malvern VIC 3144 (corporate office)",
+    "contact": "CHSP home care intake",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "Provider advertises this CHSP service; confirm current Stonnington funding and language.",
+    "sources": [
+      {
+        "label": "Provider CHSP services and intake",
+        "url": "https://www.mecwacare.org.au/services/home-care/commonwealth-home-support-program/"
+      },
+      {
+        "label": "mecwacare 2023–24 annual review — Stonnington CHSP client transition",
+        "url": "https://www.mecwacare.org.au/wp-content/uploads/2024/11/Annual-Review-23-24-O-LR-4.pdf#page=10"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [],
+    "id": "mecwacare",
+    "name": "mecwacare",
+    "service": "Social support"
+  },
+  {
+    "funding": "listed",
+    "areas": [
+      "Stonnington"
+    ],
+    "coverage": "Stonnington CHSP client transition documented; specific funded service slots not confirmed.",
+    "phone": "03 8573 4980",
+    "email": "intake@mecwacare.org.au",
+    "address": "1287 Malvern Road, Malvern VIC 3144 (corporate office)",
+    "contact": "CHSP home care intake",
+    "language": "Specific languages not established",
+    "languages": [],
+    "otherFunding": "Support at Home",
+    "notes": "Provider advertises this CHSP service; confirm current Stonnington funding and language.",
+    "sources": [
+      {
+        "label": "Provider CHSP services and intake",
+        "url": "https://www.mecwacare.org.au/services/home-care/commonwealth-home-support-program/"
+      },
+      {
+        "label": "mecwacare 2023–24 annual review — Stonnington CHSP client transition",
+        "url": "https://www.mecwacare.org.au/wp-content/uploads/2024/11/Annual-Review-23-24-O-LR-4.pdf#page=10"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Published CHSP service evidence; confirm current allocation",
+    "publishedAreas": [],
+    "id": "mecwacare",
+    "name": "mecwacare",
+    "service": "Allied health"
+  },
+  {
+    "funding": "unconfirmed",
+    "areas": [
+      "Yarra",
+      "Stonnington",
+      "Whitehorse",
+      "Manningham",
+      "Maroondah",
+      "Knox",
+      "Yarra Ranges",
+      "Boroondara"
+    ],
+    "coverage": "Advertises meals across metropolitan Melbourne; confirm delivery to postcode.",
+    "phone": "03 9872 6090",
+    "email": "info@moondelight.com.au",
+    "address": "Unit 4, 22–24 Redland Drive, Mitcham VIC 3132",
+    "contact": "Meal delivery enquiries",
+    "language": "Chinese cuisine and Chinese-language contact page; preferred spoken dialect not established.",
+    "languages": [
+      "Chinese"
+    ],
+    "otherFunding": "Support at Home (via approved provider), private purchase",
+    "notes": "Not a verified CHSP Meals on Wheels provider. Ask the approved Support at Home provider whether this supplier can be arranged, or enquire about private purchase.",
+    "sources": [
+      {
+        "label": "Supplier service and Support at Home ordering pathway",
+        "url": "https://moondelight.com.au/"
+      },
+      {
+        "label": "Contact details",
+        "url": "https://moondelight.com.au/contact/"
+      },
+      {
+        "label": "Chinese contact page",
+        "url": "https://moondelight.com.au/contact-cn/"
+      }
+    ],
+    "checked": "2026-12-27",
+    "providerUpdated": null,
+    "availability": "Unknown — confirm directly",
+    "catchmentStatus": "needs confirmation",
+    "availabilityChecked": null,
+    "fundingEvidence": "Supplier advertises Support at Home via the client's provider; no independent CHSP funding evidence found",
+    "publishedAreas": [],
+    "id": "moondelight",
+    "name": "Moon Delight — Chinese meal delivery",
+    "service": "Meals on Wheels"
   }
 ]
